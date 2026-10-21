@@ -22,9 +22,9 @@ const dateStr = pubDate.toLocaleDateString('en-GB', {
     <h1>{title}</h1>
     <p class="recipe-lede">{description}</p>
 
-    {(serves || prepTime || cookTime || totalTime) && (
+    {(serves != null || prepTime || cookTime || totalTime) && (
       <div class="recipe-stats">
-        {serves && <div>Serves<strong>{serves}</strong></div>}
+        {serves != null && <div>Serves<strong>{serves}</strong></div>}
         {prepTime && <div>Prep<strong>{prepTime}</strong></div>}
         {cookTime && <div>Cook<strong>{cookTime}</strong></div>}
         {totalTime && <div>Total<strong>{totalTime}</strong></div>}

@@ -1,6 +1,6 @@
 # no-faff
 
-A vegetarian recipe site. Simple food, no life stories, no 14 ingredients you don't have.
+A vegetarian recipe site. Simple food, no life stories.
 
 Built with [Astro](https://astro.build).
 

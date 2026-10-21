@@ -52,9 +52,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     let pagefindPromise: Promise<PagefindModule> | undefined;
     let latestSearch = 0;
-    const runtimeImport = new Function('path', 'return import(path)') as (
-      path: string,
-    ) => Promise<PagefindModule>;
+    const runtimeImport = (path: string): Promise<PagefindModule> =>
+      import(/* @vite-ignore */ path);
+
+    const sanitizeExcerpt = (html: string) =>
+      html
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/&lt;mark&gt;/g, '<mark>')
+        .replace(/&lt;\/mark&gt;/g, '</mark>');
 
     const recipePath = (url: string) => {
       const path = new URL(url, window.location.origin).pathname;
@@ -90,7 +97,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         title.textContent = result.meta?.title || 'Untitled recipe';
 
         const excerpt = document.createElement('p');
-        excerpt.innerHTML = result.excerpt || '';
+        excerpt.innerHTML = sanitizeExcerpt(result.excerpt || '');
 
         link.append(title, excerpt);
         item.append(link);
@@ -134,7 +141,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             ? '1 recipe found.'
             : `${recipeResults.length} recipes found.`,
         );
-      } catch {
+      } catch (error) {
+        console.error('Pagefind search failed:', error);
         clearResults();
         setStatus('Search is available after running a production build.');
       }
