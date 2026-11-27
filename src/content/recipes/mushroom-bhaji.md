@@ -1,6 +1,6 @@
 ---
 title: "Mushroom Bhaji"
-description: "A dry-ish mushroom curry with cumin, mustard seeds, tomato masala, kasuri methi and essential lemon at the end."
+description: "Browned mushrooms coated in a thick tomato masala with cumin, black mustard seeds and kasuri methi."
 pubDate: 2026-08-07
 category: "Quick dinners"
 tags:
@@ -12,112 +12,87 @@ tags:
   - quick
 serves: 3
 prepTime: "10 minutes"
-cookTime: "25 minutes"
-totalTime: "35 minutes"
+cookTime: "30 minutes"
+totalTime: "40 minutes"
 ---
 
 Mushrooms, properly fried, then coated in a thick tomato masala.
 
 This is the dry-ish sort of curry you eat with chapatti, roti, naan, rice, dal, or whatever else is on the table. The mushrooms should be coated, not swimming.
 
-The squeeze of lemon at the end is not decoration. It makes the whole thing snap into focus.
-
 ## Ingredients
 
-- 500g button or chestnut mushrooms, wiped clean and halved or quartered
-- 2 tablespoons oil
+- 500g button or chestnut mushrooms, rinsed, thoroughly dried and halved or quartered
+- 2 tablespoons oil, divided, plus a little more if needed
 - 1 teaspoon cumin seeds
-- 1 teaspoon mustard seeds
+- 1 teaspoon black mustard seeds
 - 1 large onion, finely chopped
 - 4 garlic cloves, crushed
-- 1 thumb of ginger, crushed or finely grated
+- 20g fresh ginger, finely grated
 - 1-2 green chillies, slit or sliced
-- 2 large tomatoes, pureed or very finely chopped
-- 1 teaspoon turmeric
+- 250g ripe tomatoes, pureed or very finely chopped
+- 1/2 teaspoon turmeric
 - 1 1/2 teaspoons ground coriander
 - 1 teaspoon chilli powder, or less to taste
 - 1 teaspoon garam masala
 - 1 teaspoon kasuri methi, crushed between your fingers
 - Salt
 - Fresh coriander, to finish
-- Lemon juice, to finish properly
+- 1/2 lemon
 
 ## Method
 
-### 1. Prepare the mushrooms
+### 1. Fry the mushrooms
 
-Do not wash the mushrooms under the tap. Wipe them clean with a damp cloth or kitchen paper.
+Give the mushrooms a quick rinse and dry them thoroughly. Halve them, or quarter any large ones.
 
-Halve them, or quarter any large ones.
+Heat 1 tablespoon of oil in a wide frying pan over a high heat. Add the mushrooms in a single layer and fry for 6-8 minutes, turning occasionally, until their released water has evaporated and they have browned. Leave them still between turns so they get some colour.
+
+If they will not fit in a single layer, fry in batches, adding a little more oil if needed. Allow another 6-8 minutes per extra batch.
+
+Lift onto a plate.
 
 ### 2. Temper the seeds
 
-Heat the oil in a large frying pan or wok over a medium-high heat.
-
-Add the cumin seeds and mustard seeds. Let them sizzle and splutter for about 30 seconds.
+Reduce the heat to medium and let the pan cool briefly. Add the remaining tablespoon of oil, then the cumin and black mustard seeds. Let them sizzle for about 30 seconds, without burning.
 
 ### 3. Cook the aromatics
 
-Add the onion with a pinch of salt.
+Add the onion with a pinch of salt. Cook for 6-8 minutes, stirring, until soft and starting to turn golden.
 
-Cook for 5-6 minutes, until soft and translucent. You want sweetness, not dark brown onion.
+Add the garlic, ginger and chillies. Cook for another 1-2 minutes.
 
-Add the garlic, ginger and chillies. Cook for another minute or two, until the raw smell has gone.
-
-### 4. Cook the tomato masala
+### 4. Reduce the tomato masala
 
 Add the tomatoes, turmeric, ground coriander and chilli powder.
 
-Cook for 7-8 minutes, stirring now and then, until the tomato has thickened and the oil starts to show at the edges.
+Cook uncovered for 7-8 minutes, stirring regularly, until thick and the oil starts to show at the edges. A spoon drawn through the masala should leave a trail rather than immediately fill with watery liquid. Give it longer if needed.
 
-This is the important bit. Raw tomato plus spices tastes thin. Cooked-down tomato masala tastes like dinner.
+### 5. Return the mushrooms and finish
 
-### 5. Add the mushrooms
+Return the mushrooms and any juices to the pan. Toss through the masala and cook uncovered for 2-3 minutes, until hot and coated. If any liquid pools, let it evaporate before finishing.
 
-Add the mushrooms and a good pinch of salt.
-
-Turn the heat up and stir hard for 2-3 minutes, so the mushrooms are coated in the masala and start giving up their water.
-
-### 6. Cover and cook
-
-Reduce the heat to medium, cover the pan and cook for 8-10 minutes.
-
-Stir once halfway through. The mushrooms will cook in their own liquid.
-
-### 7. Reduce and finish
-
-Take the lid off.
-
-If it looks watery, turn the heat up and cook uncovered for a minute or two, until the masala clings to the mushrooms.
-
-Stir in the garam masala and crushed kasuri methi. Cook for 1 final minute.
-
-Finish with coriander and a proper squeeze of lemon.
-
-Taste it before and after the lemon if you want proof. It lifts the mushrooms, sharpens the tomato and makes the spices feel brighter.
+Stir in the garam masala and crushed kasuri methi. Cook for 1 minute, then squeeze in the juice from the half lemon, scatter with coriander and taste for salt.
 
 ## Why this works
 
-Mushrooms carry a lot of water. High heat at the start helps them release it quickly, then the uncovered finish drives it off so the sauce coats instead of pools.
+**Manage moisture before browning.** Mushrooms release water as they cook. While that water pools, they simmer; once it evaporates, their surfaces can brown. A wide pan and space between the pieces help the moisture escape. The same principle applies to mushrooms for toast, pasta or a ragu.
 
-The whole cumin and mustard seeds give the oil its base flavour. The tomato masala needs time to darken and thicken before the mushrooms go in, otherwise everything tastes raw and separate.
+**Reduce the sauce before combining.** Cooking the tomato masala separately lets you judge its thickness before adding the mushrooms. Stop when it clings to a spoon, then return the mushrooms just long enough to heat through. This keeps the browned pieces from spending the whole cooking time simmering in liquid.
 
-Kasuri methi goes in at the end because its flavour is volatile. Crush it between your fingers and it makes the whole pan smell like a restaurant.
-
-The lemon at the end is what stops the bhaji tasting heavy. Mushrooms are earthy, tomato masala is deep, and the lemon cuts through both.
+More on [managing moisture and reducing sauces](/learn-to-cook/#managing-moisture).
 
 ## No-faff notes
 
 - Chestnut mushrooms have more flavour than white button mushrooms, but both work.
 - Ghee is excellent here if you do not need the recipe to be vegan.
-- If the mushrooms crowd the pan badly, cook them in a wide pan or they will steam forever.
-- Do not skip the lemon. If the bhaji tastes good but slightly dull, this is what it is missing.
+- The timings allow for one batch of mushrooms. A smaller pan or very juicy tomatoes will add cooking time.
 - Serve with [chapatti](/recipes/chapatti/), rice, dal or plain yoghurt.
 
 ## No-faff swaps
 
-- No fresh tomatoes? Use about 200g chopped tomatoes or passata.
-- No fresh ginger? Use a teaspoon of ginger paste, or leave it out.
+- No fresh tomatoes? Use 250g tinned chopped tomatoes or passata and reduce until thick.
+- No fresh ginger? Use ginger paste to taste, following the jar's guidance, or leave it out.
 - No mustard seeds? Use cumin seeds only. It will still be good.
 - No kasuri methi? Leave it out and add extra coriander at the end.
 - Want it wetter? Add a splash of water after the mushrooms have cooked down.

@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import RecipeCard from '../components/RecipeCard.astro';
-import EmailSignup from '../components/EmailSignup.astro';
 import { getCollection } from 'astro:content';
 
 const recipes = (await getCollection('recipes')).sort(
@@ -12,7 +11,7 @@ const latest = recipes.slice(0, 4);
 <BaseLayout>
   <section class="hero">
     <h1>Easy veg food. No faff.</h1>
-    <p>Tasty vegetarian food with no nonsense.</p>
+    <p>Simple ingredients. Proper cooking. Understand why it works.</p>
   </section>
 
   <div class="container">
@@ -31,14 +30,12 @@ const latest = recipes.slice(0, 4);
       <a href="/recipes/">All recipes →</a>
     </p>
 
-    <EmailSignup />
-
     <h2>What this is</h2>
     <p>
-      A small collection of vegetarian recipes that taste better than you might think.
+      Vegetarian recipes that explain what to do and why it matters.
     </p>
     <p>
-      Most things here are simple, fast, and forgiving and you can knock them up on a Tuesday.
+      No faff means doing the things that matter and leaving out the things that do not. Some dishes are quick; others need time to brown, soften or reduce. Each “Why this works” section teaches something you can use in your next meal.
     </p>
   </div>
 </BaseLayout>

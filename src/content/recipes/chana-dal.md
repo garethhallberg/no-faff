@@ -92,7 +92,9 @@ Finish with lemon or lime juice.
 
 Cooking the dal first means it gets properly tender before the acidic tomatoes go in. The tomato base cooks separately, so the onion sweetens, the cumin blooms, and the tomatoes reduce instead of tasting watery.
 
-Chana dal has more bite than red lentils. That is the point. You want soft grains with some texture left, not a completely smooth soup.
+Briefly sizzling the cumin in oil releases its aroma into the fat, carrying that flavour through the dal. Have the garlic, ginger and chilli ready so the seeds do not burn while you prepare the next ingredients. You can use this technique in rice dishes and vegetable curries too.
+
+More on [tempering spices](/learn-to-cook/#tempering-spices).
 
 ## Make it immense
 

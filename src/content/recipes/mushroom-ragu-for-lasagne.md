@@ -125,9 +125,11 @@ Stir in the basil or parsley just before using.
 
 The porcini bring depth, and the strained soaking liquid carries that flavour through the whole sauce.
 
-Fresh mushrooms only taste meaty if you brown them properly first. If they go straight into liquid, they steam and taste flat.
+Brown the fresh mushrooms before adding liquid. Let their released water evaporate, then leave them in contact with the hot pan between turns so they develop colour. This builds roasted flavour that simmering alone will not give you.
 
 Soy sauce and tomato puree add savoury depth. Balsamic at the end sharpens the sauce. Milk or cream rounds it off so it feels like ragu rather than tomato mushrooms.
+
+More on [browning and building savoury depth](/learn-to-cook/#browning-and-umami).
 
 ## No-faff notes
 

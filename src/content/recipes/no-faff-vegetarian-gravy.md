@@ -82,6 +82,14 @@ Taste before serving.
 
 Add salt, soy, Marmite or miso if it tastes flat. Add a splash of vinegar, lemon or wine if it feels too heavy. Add a tiny pinch of sugar if it tastes too sharp.
 
+## Why this works
+
+**Build flavour in stages.** Softening and lightly browning the onion gives the gravy sweetness and depth. A little soy sauce, miso or Marmite adds savouriness. Cooking flour in the fat before gradually adding stock helps it disperse without forming lumps; simmering then thickens the gravy.
+
+**Balance after reducing.** Water evaporates as the gravy simmers, concentrating the salt already in the stock and condiments. Taste at the end before adding more. A few drops of vinegar can lift a heavy gravy; a little butter can soften a sharp one. Adjust a small amount at a time and taste again. This works for soups and stews too.
+
+More on [building and balancing flavour](/learn-to-cook/#building-and-balancing-flavour).
+
 ## No-faff notes
 
 - Too thin? Simmer it down, or stir in a little cornflour mixed with cold water.

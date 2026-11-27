@@ -1,6 +1,5 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-import EmailSignup from '../components/EmailSignup.astro';
 import type { CollectionEntry } from 'astro:content';
 
 interface Props {
@@ -35,9 +34,5 @@ const dateStr = pubDate.toLocaleDateString('en-GB', {
       <slot />
     </div>
 
-    <EmailSignup
-      heading="Like this kind of cooking?"
-      blurb="Get 5 more easy veg dinners straight to your inbox."
-    />
   </article>
 </BaseLayout>
